@@ -1,0 +1,11 @@
+[project]
+name = "alphadesk"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents[koyeb]==1.2.0",
+    "opentelemetry-api<1.46",
+    "opentelemetry-exporter-otlp-proto-http<1.46",
+    "opentelemetry-sdk<1.46",
+]
